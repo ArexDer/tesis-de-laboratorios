@@ -37,7 +37,7 @@ public class Equipo {
     private String codigoInventario;
 
     @Column(name = "nombre", nullable = false, length = 100)
-    private String nombre;
+    private String nombre; // tipo
 
     @Column(name = "marca", length = 50)
     private String marca;
